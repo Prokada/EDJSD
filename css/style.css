@@ -1,0 +1,58 @@
+/*-- Body Reset --*/
+body {
+  overflow-x: hidden;
+  font-family: 'Montserrat', sans-serif;
+  color: #6a8097;
+}
+
+/*============ TOP BAR ============*/
+.top-bar {
+  background-color: #032e69d8;
+}
+
+.top-bar a{
+  color: #fff;
+  text-decoration: none !important;
+  font-size: 1.1rem;
+}
+
+/*============ NAVBAR ============*/
+.navbar-brand span {
+    color: #032e69d8;
+    font-size: 1.1rem;
+    font-weight: 700;
+    font-family: 'Montserrat', sans-serif;
+}
+
+.nav-link {
+    color: #032e69d8 !important;
+    font-size: 1.1rem;
+    font-weight: 500;
+    font-family: 'Oswald', sans-serif;
+}
+
+.nav-link.active, .nav-link:hover {
+    color: #0e56bcd8 !important;
+}
+
+/*============ FOOTER ============*/
+.site-footer {
+    background-color: #032e69d8;
+    color: #ffffff;
+    padding: 20px 0;
+}
+
+.site-footer h5 {
+    font-size: 1.2rem;
+    font-weight: 600;
+    margin-bottom: 15px;
+    font-family: 'Oswald', sans-serif;
+}
+
+/* Footer links: remove default underline and inherit footer color */
+.site-footer a{
+  text-decoration: none;
+  color: inherit;
+}
+
+

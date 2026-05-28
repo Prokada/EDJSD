@@ -1,0 +1,17 @@
+# Ignore common files
+node_modules/
+vendor/
+.DS_Store
+Thumbs.db
+.env
+*.log
+composer.lock
+.idea/
+.vscode/
+
+# PHP uploads or runtime files
+uploads/
+
+# Ignore OS and editor files
+*.swp
+*~
